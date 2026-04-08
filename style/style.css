@@ -1,0 +1,79 @@
+charset utf-8
+
+:root {
+    --fundo: #222640;      /* Azul escuro (Espaço) */
+    --primaria: #0420BF;   /* Azul vibrante (Energia/Ação) */
+    --destaque: #F2B705;   /* Dourado (Recursos/Alertas) */
+    --sucesso: #97BF04;    /* Verde (Produção/Status OK) */
+    --texto: #6B9FBF;      /* Cinza azulado (Leitura) */
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    /*display: flex;*/
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+nav a {
+    color: var(--primaria);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--destaque);
+}
+
+main {
+    /*display: flex;*/
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--primaria);
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1 1 calc(33% - 40px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: var(--destaque);
+}
+
+.card p {
+    color: var(--texto);
+}
+
+/* Força cada seção a ocupar 100% da largura, empilhando-as verticalmente */
+main section {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px; /* Adiciona um espaço entre elas para não ficarem coladas */
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--primaria);
+    color: var(--texto);
+    margin-top: 20px;
+}
+
+/*@media (max-width: 768px) {
+    .card {
+        flex: 1 1 100%;
+    }
+}*/

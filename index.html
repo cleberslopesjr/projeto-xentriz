@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="https://github.com/cleberslopesjr">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👽 Projeto Xentriz</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header>
+        <h1>👽 Projeto Xentriz</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Centro de Comando Interestelar</h2>
+            <p>Este repositório é o núcleo técnico do **Projeto Xentriz**. A plataforma esta sendo desenvolvida para atuar como um painel logístico de alta performance para o jogo OGame, priorizando a soberania digital através de código puro e monitoramento em tempo real.</p>
+        </section>
+
+        <section>
+            <h2>🛰️ Sobre o Projeto</h2>
+            <p>O Xentriz esta sendo projetado para oferecer uma experiência de monitoramento tático síncrona, focada na otimização de frotas e ativos interestelares. O foco principal é a entrega de dados precisos (Astrofísica e Colonização) com o menor consumo de hardware possível.</p>
+            <ul>
+                <li><span class="negrito">Desenvolvedor:</span> Cleber Silva Lopes Junior;</li>
+                <li><span class="negrito">Hardware Alvo:</span> Samsung A12 (Mobile) | Asus X450L (Desktop);</li>
+                <li><span class="negrito">Arquitetura:</span> Vanilla Web Engine (Sem Frameworks);</li>
+                <li><span class="negrito">Objetivo:</span> Demonstração funcional para integração oficial via API Gameforge.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🎯 Objetivo Principal</h2>
+            <p>O propósito central deste projeto é mitigar inconsistências e lacunas de memória na IA Gemini (instância Xentriz), estabelecendo uma persistência de dados estruturada via Firebase. O sistema permitirá que a IA realize operações CRUD (Create, Read, Update, Delete) de forma autônoma, garantindo a integridade e a precisão das informações logísticas e estratégicas do usuário em tempo real.</p>
+        </section>
+
+        <section>
+            <h2>🛠️ Tecnologias e Implementações</h2>
+            <p>O desenvolvimento segue a filosofia de "Programador Raiz", garantindo controle total sobre cada instrução:</p>
+            <ul>
+                <li>* **Performance Extrema:** Código nativo em **Vanilla JavaScript** para processamento sem latência;</li>
+                <li>* **Persistência:** Integração nativa com **Firebase Firestore** para sincronização multi-dispositivo;</li>
+                <li>* **Arquitetura Mobile-First:** Design responsivo focado na usabilidade em telas compactas;</li>
+                <li>* **Soberania Técnica:** Independência total de ferramentas de build pesadas ou Node.js.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>📂 Estrutura do Repositório</h2>
+            <ul>
+                <li><code>index.html</code>: Hub de comando e interface principal;</li>
+                <li><code>style.css</code>: Estilização temática alienígena e layout responsivo;</li>
+                <li><code>script.js</code>: Cérebro da aplicação e lógica de comunicação com Firebase;</li>
+                <li><code>assets/</code>: Diretório de recursos visuais e identidade da marca Xentriz.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🚀 Status do Desenvolvimento</h2>
+            <ul>
+                <li>- [x] Configuração da Infraestrutura Firebase;</li>
+                <li>- [x] Definição de Identidade Visual Profissional;</li>
+                <li>- [ ] Implementação do Esqueleto HTML5 Semântico;</li>
+                <li>- [ ] Integração do SDK Firebase via CDN;</li>
+                <li>- [ ] Lógica de Cálculo de Astrofísica 9;</li>
+                <li>- [ ] Deploy via Firebase Hosting.</li>
+            </ul>
+        </section>
+
+    </main>
+    <footer>
+        <p>Desenvolvido por Cleber Lopes Jr. — <a href="https://github.com/cleberslopesjr" target="_blank">GitHub</a></p>
+    </footer>
+    <!-- Abaixo Script do Firebase -->
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDFGRojUQ1KzYul7Mj3MIyCbqH6oVM5ytg",
+    authDomain: "projeto-xentriz.firebaseapp.com",
+    projectId: "projeto-xentriz",
+    storageBucket: "projeto-xentriz.firebasestorage.app",
+    messagingSenderId: "1046671722480",
+    appId: "1:1046671722480:web:57e65cd1d5a91a8276bf35",
+    measurementId: "G-YZ3BMZWTY3"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  <!-- Fim do Script do Firebase -->
+</script>
+</body>
+</html>
